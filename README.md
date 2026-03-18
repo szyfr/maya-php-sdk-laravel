@@ -3,13 +3,13 @@ A modern PHP SDK for integrating Maya Checkout payment gateway, built with [Salo
 
 ## Features
 
-✅ **Type-Safe Data Objects** - Full type safety with PHP 8.2+ and comprehensive data objects  
-✅ **Saloon HTTP Client** - Modern, elegant HTTP client with excellent testing support  
-✅ **Laravel 12 Integration** - Service provider, facade, and auto-discovery  
-✅ **Webhook Signature Validation** - Secure HMAC SHA256 webhook verification  
-✅ **Comprehensive Testing** - PEST test suite with 100% coverage  
-✅ **Code Quality Tools** - Pint, Rector, and PHPStan configured  
-✅ **Sandbox & Production** - Easy environment switching
+**Type-Safe Data Objects** - Full type safety with PHP 8.2+ and comprehensive data objects  
+**Saloon HTTP Client** - Modern, elegant HTTP client with excellent testing support  
+**Laravel 12 Integration** - Service provider, facade, and auto-discovery  
+**Webhook Signature Validation** - Secure HMAC SHA256 webhook verification  
+**Comprehensive Testing** - PEST test suite with 100% coverage  
+**Code Quality Tools** - Pint, Rector, and PHPStan configured  
+**Sandbox & Production** - Easy environment switching
 
 ## Requirements
 
